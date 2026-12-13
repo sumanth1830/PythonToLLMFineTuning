@@ -1,0 +1,4 @@
+invoice,date,amount,source_file
+INV-2024-0015,2024-11-15,12.0,c.txt
+INV-2024-0012,2024-11-03,1250.0,a.txt
+INV-2024-0013,2024-11-05,980.5,a.txt
