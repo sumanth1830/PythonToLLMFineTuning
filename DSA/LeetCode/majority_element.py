@@ -48,3 +48,10 @@ print(op)
 
 # Also sort and compare the adjacent elements until they don't match and verify the count
 # SC: O(1), TC: O(nlogn)
+
+
+# A count of 0 means everything so far has canceled out in pairs,
+# so the current candidate has no lead in that prefix.
+# It could still be the majority overall.
+# What matters is that the majority element still has more than half of the remaining elements,
+# so starting over is safe.
